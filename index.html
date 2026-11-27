@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cowbas® | Hub Oficial</title>
+  <meta name="description" content="Central oficial do Cowbas®: comandos da live, comando de voz, RetroAchievements, Hall dos Conquistadores e canal do YouTube.">
+  <meta name="theme-color" content="#0d0f14">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#comandos">Pular para o conteúdo</a>
+
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a class="brand" href="#inicio" aria-label="Cowbas, início">
+        <span class="brand__logo" aria-hidden="true">C</span>
+        <span class="brand__text">COWBAS<sup>®</sup></span>
+        <span class="badge badge--live" id="liveBadge" hidden>● AO VIVO</span>
+      </a>
+      <nav class="nav" aria-label="Seções do site">
+        <a href="#comandos">Comandos &amp; Voz</a>
+        <a href="#retroachievements">RetroAchievements</a>
+        <a href="#hall">Hall dos Conquistadores</a>
+        <a href="#canal">Canal &amp; Links</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="container hero__inner">
+        <div>
+          <p class="eyebrow">RetroGames · Tutoriais · Conquistas</p>
+          <h1>Cowbas<sup>®</sup> <span class="accent">Hub</span></h1>
+          <p class="hero__sub" id="heroSub"></p>
+          <div class="hero__actions" id="heroActions"></div>
+        </div>
+        <ul class="stats" id="heroStats" aria-label="Resumo do canal"></ul>
+      </div>
+    </section>
+
+    <section class="section" id="comandos" aria-labelledby="h-comandos">
+      <div class="container">
+        <h2 id="h-comandos"><span class="h-ico">⌨</span> Comandos da Live &amp; Comando de Voz</h2>
+        <p class="section__lead">Busque, filtre e clique em <strong>Copiar</strong> para usar o comando no chat.</p>
+
+        <div class="toolbar">
+          <label class="search" for="cmdSearch">
+            <span class="sr-only">Buscar comando</span>
+            <input id="cmdSearch" type="search" placeholder="Buscar comando, descrição ou categoria…" autocomplete="off">
+          </label>
+          <div class="chips" id="cmdFilters" role="group" aria-label="Filtrar por categoria"></div>
+        </div>
+
+        <p class="count" id="cmdCount" aria-live="polite"></p>
+        <div class="grid grid--cmd" id="cmdGrid"></div>
+        <p class="empty" id="cmdEmpty" hidden>Nenhum comando encontrado. Tente outro termo.</p>
+
+        <aside class="fallback" id="voiceFallback"></aside>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="retroachievements" aria-labelledby="h-ra">
+      <div class="container">
+        <h2 id="h-ra"><span class="h-ico">🏆</span> RetroAchievements</h2>
+        <div class="ra" id="raWrap"></div>
+        <h3 class="subhead">Jogos em destaque</h3>
+        <div class="grid grid--games" id="raGames"></div>
+      </div>
+    </section>
+
+    <section class="section" id="hall" aria-labelledby="h-hall">
+      <div class="container">
+        <h2 id="h-hall"><span class="h-ico">🥇</span> Hall dos Conquistadores</h2>
+        <div class="hall" id="hallWrap"></div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="canal" aria-labelledby="h-canal">
+      <div class="container">
+        <h2 id="h-canal"><span class="h-ico">▶</span> Canal do YouTube &amp; Links</h2>
+        <div class="grid grid--links" id="linksGrid"></div>
+        <h3 class="subhead">Playlists e vídeos</h3>
+        <div class="grid grid--links" id="playlistsGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Cowbas® · Feito para hospedar no GitHub Pages.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
